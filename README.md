@@ -6,7 +6,7 @@ This program models the core of a music streaming application using object-orien
 ![Class Diagram](docs/Сlasses.png)
 
 ## 2. How to compile and run
-From the root directory of the repository:
+From the root directory of the repository :
 
 ```bash
 javac -d out src/*.java

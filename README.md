@@ -3,7 +3,7 @@
 ## 1. What the program does
 This program models the core of a music streaming application using object-oriented programming in Java. An `Artist` object is immutable and stores validated information about the performer (name, genre, and debut year). A `Song` belongs to one `Artist`, tracks its duration, and counts plays and likes with a strict rule of at most one like per play. A `Playlist` manages an ordered, fixed-capacity array of songs, supporting adding without duplicates, removing without gaps, reordering (`moveUp`), and sharing the exact same `Song` object across multiple playlists.
 
-![Class Diagram](docs/classes.png)
+![Class Diagram](docs/Сlasses.png)
 
 ## 2. How to compile and run
 From the root directory of the repository:
